@@ -1,0 +1,216 @@
+/* DEVELOPER: Lizzete Olavarrieta, IS117-005, Fall 2025 */
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+}
+
+
+img {
+    border-radius: 12px;
+}
+
+
+.top-bar {
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 14px;
+    padding: 6px 20px;
+}
+
+
+.navbar-container {
+    background: white;
+    border-bottom: 1px solid #d0cdcd;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.navbar-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #8a5ca2;
+    text-decoration: none;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #d0cdcd;
+    min-width: 150px;
+    z-index: 20;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.icons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.icons img {
+    width: 20px;
+    height: 20px;
+}
+
+
+.header-image {
+    position: relative;
+    width: 100%;
+}
+
+.header-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.blog-title {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 3px 3px 6px #000000;
+}
+
+.gradient-section {
+    background: linear-gradient(to bottom, #f3f3f3, #ffffff);
+    padding: 50px 0;
+}
+
+.section-heading {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.custom-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.custom-card-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.custom-card-title {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #8a5ca2;
+    margin-bottom: 10px;
+}
+
+.custom-card-text {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.custom-card-btn {
+    display: inline-block;
+    background-color: #8a5ca2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.blog-content-wrapper {
+    max-width: 900px;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+.blog-content-wrapper img {
+    float: left;
+    width: 55%;
+    margin-right: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+.blog-content-wrapper p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.blog-title-page {
+    font-family: Georgia, serif;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #8a5ca2;
+}
+
+footer {
+    background-color: #3e3c48;
+    color: #8a5ca2;
+    padding: 15px;
+    text-align: center;
+}

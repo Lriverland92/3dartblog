@@ -1,0 +1,101 @@
+<!-- DEVELOPER: Lizzete Olavarrieta, IS117-005, Fall 2025 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Material Layers in UE5</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="top-bar">Blog</div>
+
+<div class="navbar-container">
+    <div class="navbar-inner">
+        <a href="index.html" class="brand">Lizzete Olavarrieta</a>
+
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+
+            <li class="dropdown">
+                <a href="#" class="dropbtn">Blog</a>
+                <div class="dropdown-content">
+                    <a href="texturing.html">Texturing</a>
+                    <a href="modeling.html">3D Modeling</a>
+                    <a href="unreal.html">Unreal Engine</a>
+                </div>
+            </li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <a href="#"><img src="images/youtube_icon.png" alt="YouTube"></a>
+            <a href="#"><img src="images/instagram_icon.png" alt="Instagram"></a>
+            <a href="#"><img src="images/facebook_icon.png" alt="Facebook"></a>
+            <a href="#"><img src="images/x_icon.png" alt="Twitter"></a>
+        </div>
+    </div>
+</div>
+
+<div class="container" style="padding: 60px 0;">
+
+    <h1 class="blog-title-page">Material Layers In UE5: What Are They & Why Should You Use Them?</h1>
+
+    <div class="blog-content-wrapper">
+
+        <img src="images/unreal.png" alt="Unreal Engine Material Layers">
+
+        <p>
+            Material Layers in Unreal Engine 5 make it possible to create clean, modular, and reusable materials. Instead of building
+            giant shader graphs with endless nodes, layers help you organize materials the same way you organize textures in Substance
+            Painter — as separate, stackable components.
+        </p>
+
+        <p>
+            A Material Layer behaves like a “mini material.” You can create a layer just for painted metal, one for clean metal,
+            one for rust, one for dust, or even one for moss. Each layer has its own parameters and logic, which makes it easy to
+            reuse across different props or environment assets.
+        </p>
+
+        <p>
+            Layer Blends determine how these materials mix together. You can blend them using height maps, RGB masks, procedural noise,
+            or manual vertex painting. This gives you total control over where each material appears on your mesh inside Unreal —
+            no need to rebake or texture everything again.
+        </p>
+
+        <p>
+            For environment artists, Material Layers speed up production dramatically. Instead of exporting a dozen variations of the
+            same texture, you create one layered material and simply adjust masks for each asset. Rocks, cliffs, wooden planks, and
+            concrete surfaces all benefit from this workflow.
+        </p>
+
+        <p>
+            Another advantage is optimization. Unreal Engine handles layered materials more efficiently than massive shader graphs
+            with duplicated nodes. You reduce redundant work, save shader compile time, and keep your project cleaner and easier
+            to maintain.
+        </p>
+
+        <p>
+            If your goal is to build large environments with consistent materials — or if you want your props to show realistic
+            wear and tear — Material Layers are an incredibly powerful system. Once you master layering and blending, you’ll be able
+            to create more believable scenes with half the effort.
+        </p>
+
+        <div style="clear:both;"></div>
+    </div>
+</div>
+
+<footer>
+    ©2025 Lizzete Rivera Olavarrieta | Terms | Privacy
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
